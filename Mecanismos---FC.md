@@ -5,7 +5,7 @@
 ## Información Mensajería
 | No. | Nombre Servicio | Descripción Interfaz | Canal | Proveedor | Nombre Operación | Dominio |
 | --- | --------------- | -------------------- | ----- | --------- | ---------------- | ------- |
-| 1   | SrvReturnBalanceSettleAccGMF | Devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  | SOFIA | Flexcube | AddReturnBalanceSettleAccGMF | accounts |
+| 1   | SrvReturnBalanceSettleAccGMF | Devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  | SOFIA | Flexcube | GetReturnBalanceSettleAccGMF | accounts |
 
 
 ## Información del Legado
