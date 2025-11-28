@@ -21,29 +21,6 @@
 
 ## Glosario
 
-NOTA: Para la correcta ejecución de los comandos que hacen parte del guión de montaje y sus anexos, se debe realizar el reemplazo de las siguientes palabras clave con el valor adecuado para cada ambiente:
-
-BROKERNAME: Reemplazar por el nombre de la instancia de IBM Integration Bus creada para el ambiente donde se ejecutarán los comandos.
-
-GRUPOEJECUCION: Reemplazar por el nombre del grupo de ejecución donde se desplegaran las aplicaciones.
-
-WSRRURL: Reemplazar por la URL del ambiente de WSRR donde se realizará el despliegue.
-
-WSRRUSER: Reemplazar por nombre de usuario usado para conectarse a WSRR.
-
-QMNAME: Reemplazar por el nombre el Queue Manager creada para el ambiente donde se ejecutarán los comandos.
-
-DBUSER: Reemplazar por el nombre de usuario usado para conectarse a la base de datos.
-
-FOLDERPATH: Reemplazar por la ruta base donde reposa la documentación, scripts y fuentes ubicada en el directorio de SVN: 
-
-Documentación:
-
-[int-iib-srv-SrvReturnBalanceSettleAccGMF-middleware-esql.wiki](https://github.com/BancoPopular/int-iib-srv-SrvReturnBalanceSettleAccGMF-middleware-esql/wiki)
-
-Fuentes:
-
-[int-iib-srv-SrvReturnBalanceSettleAccGMF-middleware-esql](https://github.com/BancoPopular/int-iib-srv-SrvReturnBalanceSettleAccGMF-middleware-esql)
 
 
 ## Prerrequisitos
