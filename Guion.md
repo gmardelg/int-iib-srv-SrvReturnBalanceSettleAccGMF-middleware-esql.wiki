@@ -131,7 +131,7 @@ runmqsc QMNAME  < /FOLDERPATH/Verify\_MQ-SrvReturnBalanceSettleAccGMF.mq |tee MQ
 
 ## Restauración Base de Datos
 
-Para el reverso de la creación de registros de Homologación que requieren los servicios, se debe ingresar a la base de datos AUDITORIA y realizar la ejecución con base en el contenido del script de Homologación Reverse\_BD\_SrvReturnBalanceSettleAccGMF.sql
+
 
 Este script de encuentra en la ruta  /FOLDERPATH/DB.  Posteriormente, verificar la inserción de registros en la base de datos.
 
