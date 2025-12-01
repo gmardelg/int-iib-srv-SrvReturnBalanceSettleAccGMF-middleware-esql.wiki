@@ -71,7 +71,13 @@ runmqsc QMNAME  < /FOLDERPATH/Verify\_MQ-SrvReturnBalanceSettleAccGMF.mq |tee MQ
 
 ## Configuración Base de Datos
 
-N/A
+Para la creación de registros de Homologación que requieren los servicios, se debe ingresar a la base de datos AUDITORIA y realizar la ejecución con base en el contenido del script de Homologación BD\_SrvReturnBalanceSettleAccGMF.sql  y Verify\_BD\_SrvReturnBalanceSettleAccGMF
+
+Este script de encuentra en la ruta /FOLDERPATH /DB.  Posteriormente, verificar la inserción de registros en la base de datos.
+
+Colocar respectiva información de acuerdo con la solicitud de Base de datos.
+
+
 
 ## Despliegue de Componente de Configuración en WSRR
 
@@ -125,7 +131,9 @@ runmqsc QMNAME  < /FOLDERPATH/Verify\_MQ-SrvReturnBalanceSettleAccGMF.mq |tee MQ
 
 ## Restauración Base de Datos
 
-N/A
+Para el reverso de la creación de registros de Homologación que requieren los servicios, se debe ingresar a la base de datos AUDITORIA y realizar la ejecución con base en el contenido del script de Homologación Reverse\_BD\_SrvReturnBalanceSettleAccGMF.sql
+
+Este script de encuentra en la ruta  /FOLDERPATH/DB.  Posteriormente, verificar la inserción de registros en la base de datos.
 
 ## Restauración de Componente de Configuración en WSRR
 
