@@ -133,8 +133,6 @@ runmqsc QMNAME  < /FOLDERPATH/Verify\_MQ-SrvReturnBalanceSettleAccGMF.mq |tee MQ
 
 
 
-Este script de encuentra en la ruta  /FOLDERPATH/DB.  Posteriormente, verificar la inserción de registros en la base de datos.
-
 ## Restauración de Componente de Configuración en WSRR
 
 N/A
