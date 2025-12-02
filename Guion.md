@@ -55,6 +55,19 @@ Para el montaje de los servicios de SrvReturnBalanceSettleAccGMF que cubren los 
 
 ## Configuración de Objetos MQ
 
+Utilizando una herramienta de transferencia de archivos remota (p.e: WinSCP) conectarse al servidor de IIB con el usuario mqsi y copiar los scripts de configuración de objetos MQ: 
+
+MQ-SrvReturnBalanceSettleAccGMF.mq y Verify\_MQ-SrvReturnBalanceSettleAccGMF.mq que se encuentran en el directorio /FOLDERPATH/MQ.
+
+1. Utilizando la consolaSSH (Putty) asignar permisos (775) sobre los scripts en el servidor.
+1. Utilizando la consolaSSH (Putty) ejecutar los siguientes comandos como usuario mqsi:
+
+runmqsc QMNAME  < /FOLDERPATH/MQ-SrvReturnBalanceSettleAccGMF.mq |tee MQ-SrvReturnBalanceSettleAccGMF.log
+
+runmqsc QMNAME  < /FOLDERPATH/Verify\_MQ-SrvReturnBalanceSettleAccGMF.mq |tee MQ\_Verify-SrvReturnBalanceSettleAccGMF.log
+
+1. Verificar que los dos scripts no generen errores.
+1. Descargar los archivos MQ-SrvReturnBalanceSettleAccGMF.log y MQ\_Verify-SrvReturnBalanceSettleAccGMF.log que se generan en el punto 2 como soporte de evidencias del despliegue.
 
 ## Configuración Base de Datos
 
