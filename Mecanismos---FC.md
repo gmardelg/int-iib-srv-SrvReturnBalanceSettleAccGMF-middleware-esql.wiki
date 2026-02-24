@@ -13,7 +13,7 @@
 | Servicio | FCUBSUPService |
 | -------------------------- | -------------------------- |
 | Operación | CreateTransaction |
-| Entidad | Flexcube |
+| Entidad | Flexcube1 |
 | Plataforma | IIB |
 | Protocolo | JMS |
 | Formato | XML |
