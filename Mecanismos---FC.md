@@ -2,7 +2,7 @@
 
 ## Especificación Técnica Servicio: "SrvReturnBalanceSettleAccGMF" - "AddReturnBalanceSettleAccGMF"
 
-## Información Mensajería
+## Informacion Mensajeria
 | No. | Nombre Servicio | Descripción Interfaz | Canal | Proveedor | Nombre Operación | Dominio |
 | --- | --------------- | -------------------- | ----- | --------- | ---------------- | ------- |
 | 1   | SrvReturnBalanceSettleAccGMF | Devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  | SOFIA | Flexcube | AddReturnBalanceSettleAccGMF | accounts |
