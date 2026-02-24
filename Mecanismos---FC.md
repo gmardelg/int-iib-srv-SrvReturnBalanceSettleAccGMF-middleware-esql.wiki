@@ -8,7 +8,7 @@
 | 1   | SrvReturnBalanceSettleAccGMF | Devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  | SOFIA | Flexcube | AddReturnBalanceSettleAccGMF | accounts |
 
 
-## Información del Legado
+## Informacion del Legado
 
 | Servicio | FCUBSUPService |
 | -------------------------- | -------------------------- |
