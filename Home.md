@@ -1,15 +1,15 @@
 # Componente
 
-### *SrvReturnBalanceSettleAccGMF* 
+### SrvModifyOverdraftLineFlexcube
 
 ## Backend
 
 Flexcube
 
-## Respositorio Fachada de la funcionalidad:
+## Repositorio Fachada de la funcionalidad:
 
-[int-iib-fcd-SrvReturnBalanceSettleAccGMFFcd-middleware-esql](https://github.com/gmardelg/int-iib-fcd-SrvReturnBalanceSettleAccGMFFcd-middleware-esql/wiki)
+[int-iib-fcd-SrvReturnBalanceSettleAccGMFFcd-middleware-esql](https://github.com/gmardelg/int-iib-fcd-SrvReturnBalanceSettleAccGMFFcd-middleware-esql)
 
 ## Fecha Elaboracion
 
-13/06/25
+2026-01-26
