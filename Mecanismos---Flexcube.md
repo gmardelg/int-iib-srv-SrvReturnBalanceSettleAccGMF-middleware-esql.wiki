@@ -482,7 +482,7 @@ ESB</th>
 | Nombre de la tabla en BD: | ESB_HOMOLOGATION |
 | Si se guarda en cache indicar su nombre: | HOMOLOGATIONS |
 | Indicar Atributo (NOM_ATTRIBUTE): | Canal |
-| Campo a homologar: | SOURCE|
+| Campo a homologar: | SOURCE , NUEVA_VAR|
 
 | Nombre de la BD: | AUDITORIA |
 | ------------------------- | ------------------- |
