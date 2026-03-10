@@ -70,17 +70,8 @@ runmqsc QMNAME  < /FOLDERPATH/Verify\_MQ-SrvReturnBalanceSettleAccGMF.mq |tee MQ
 1. Descargar los archivos MQ-SrvReturnBalanceSettleAccGMF.log y MQ\_Verify-SrvReturnBalanceSettleAccGMF.log que se generan en el punto 2 como soporte de evidencias del despliegue.
 
 ## Configuracion Base de Datos
-
-Para la creación de registros de Homologación que requieren los servicios, se debe ingresar a la base de datos AUDITORIA y realizar la ejecución con base en el contenido del script de Homologación BD\_SrvReturnBalanceSettleAccGMF.sql  y Verify\_BD\_SrvReturnBalanceSettleAccGMF.slq
-
-Este script de encuentra en la ruta /FOLDERPATH /DB.  Posteriormente, verificar la inserción de registros en la base de datos.
-
-Colocar respectiva información de acuerdo con la solicitud de Base de datos.
-
-|Ambiente|SID|Esquema|IP|Puerto|
-| :- | :- | :- | :- | :- |
-|QA|BUSQA19|AUDITORIA|10.200.154.69|1522|
-|Producción|<p>IIB10PRD1</p><p>IIB10PRD2</p>|` `AUDITORIA|<p>10.212.12.5 Nodo 1</p><p>10.212.12.6 Nodo 2</p><p>BUSBDPROD-SCAN </p><p>(Servicio RAC DB </p><p>10.212.12.9 </p><p>10.212.12.12</p><p>10.212.12.13)</p>|` `1532|
+ 
+**N/A**
 
 
 
