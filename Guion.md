@@ -4,7 +4,7 @@
   - [Glosario](#glosario)
   - [Prerrequisitos](#prerrequisitos)
   - [Configuración de Objetos MQ](#configuración-de-objetos-mq)
-  - [Configuracion Base de Datos](#configuración-base-de-datos)
+  - [Configuracion Base de Datos](#configuracion-base-de-datos)
   - [Despliegue de Componente de Configuración en WSRR](#despliegue-de-componente-de-configuración-en-wsrr)
   - [Despliegue de los Componentes de la Solución](#despliegue-de-los-componentes-de-la-solución)
   - [Configuración Consumo de Servicios REST](#configuración-consumo-de-servicios-rest)
