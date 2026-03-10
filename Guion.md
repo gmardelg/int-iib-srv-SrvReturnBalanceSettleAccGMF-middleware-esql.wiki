@@ -4,7 +4,7 @@
   - [Glosario](#glosario)
   - [Prerrequisitos](#prerrequisitos)
   - [Configuración de Objetos MQ](#configuración-de-objetos-mq)
-  - [Configuración Base de Datos](#configuración-base-de-datos)
+  - [Configuracion Base de Datos](#configuración-base-de-datos)
   - [Despliegue de Componente de Configuración en WSRR](#despliegue-de-componente-de-configuración-en-wsrr)
   - [Despliegue de los Componentes de la Solución](#despliegue-de-los-componentes-de-la-solución)
   - [Configuración Consumo de Servicios REST](#configuración-consumo-de-servicios-rest)
@@ -69,7 +69,7 @@ runmqsc QMNAME  < /FOLDERPATH/Verify\_MQ-SrvReturnBalanceSettleAccGMF.mq |tee MQ
 1. Verificar que los dos scripts no generen errores.
 1. Descargar los archivos MQ-SrvReturnBalanceSettleAccGMF.log y MQ\_Verify-SrvReturnBalanceSettleAccGMF.log que se generan en el punto 2 como soporte de evidencias del despliegue.
 
-## Configuración Base de Datos
+## Configuracion Base de Datos
 
 Para la creación de registros de Homologación que requieren los servicios, se debe ingresar a la base de datos AUDITORIA y realizar la ejecución con base en el contenido del script de Homologación BD\_SrvReturnBalanceSettleAccGMF.sql  y Verify\_BD\_SrvReturnBalanceSettleAccGMF.slq
 
