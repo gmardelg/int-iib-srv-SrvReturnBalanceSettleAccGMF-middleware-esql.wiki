@@ -70,7 +70,7 @@ runmqsc QMNAME  < /FOLDERPATH/Verify\_MQ-SrvReturnBalanceSettleAccGMF.mq |tee MQ
 1. Descargar los archivos MQ-SrvReturnBalanceSettleAccGMF.log y MQ\_Verify-SrvReturnBalanceSettleAccGMF.log que se generan en el punto 2 como soporte de evidencias del despliegue.
 
 ## Configuracion Base de Datos
-aaaaaN/A    dfsdf
+N/A
 
 
 
