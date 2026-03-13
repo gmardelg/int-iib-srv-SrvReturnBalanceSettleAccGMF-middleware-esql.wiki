@@ -5,14 +5,14 @@
 ## Informacion Mensajeria
 | No. | Nombre Servicio | Descripcion Interfaz | Canal | Proveedor | Nombre Operacion | Dominio |
 | --- | --------------- | -------------------- | ----- | --------- | ---------------- | ------- |
-| 1   | SrvOverdraftLine_ModifyOverdraftLine| Modificacion de las lineas de sobregiro desde el canal Sofia | Sofia | Flexcube | ModifyOverdraftLine| prodschnsmngt |
+| 1   | SrvOverdraftLine_ModifyOverdraftLine| Modificacion de las lineas de sobregiro desde el canal Sofia | Sofia | Flexcube | ModifyOverdraftLine | prodschnsmngt |
 
 
 ## Informacion del Legado
 
 | Servicio | LSFacilityService |
 | -------------------------- | -------------------------- |
-| Operacion | FacilityModify |
+| Operación | FacilityModify |
 | Entidad | Flexcube |
 | Plataforma | IIB |
 | Protocolo | JMS |
@@ -35,7 +35,7 @@
 <table border='1' cellspacing='0' cellpadding='5'>
  <thead>
   <tr>
-   <th colspan='13'>Mensaje Solicitud</th>
+   <th colspan='14'>Mensaje Solicitud</th>
   </tr>
   <tr>
    <th colspan='4'>Campo Origen
@@ -78,11 +78,11 @@ Flexcube</th>
     <tr>
      <td>v1:ModifyOverdraftLineRequest/v1:ModifyOverdraftLineRq/ifx:MsgRqHdr/v2:Channel</td>
            <td>String</td>
-                    <td>1</td>
+                    <td>0..1</td>
                     <td>N/A</td>
            <td>FCUBS_REQ_ENV/FCUBS_HEADER/SOURCE</td>
            <td>String</td>
-           <td>1</td>
+           <td>0..1</td>
            <td>N/A</td>
            <td>N/A</td>
            <td>Homologacion</td>
@@ -93,11 +93,11 @@ Flexcube</th>
     <tr>
      <td>v1:ModifyOverdraftLineRequest/v1:ModifyOverdraftLineRq/ifx:MsgRqHdr/ifx:BankInfo/ifx:BranchId</td>
                     <td>String</td>
-                    <td>1</td>
+                    <td>0..1</td>
                     <td>N/A</td>
                     <td>FCUBS_REQ_ENV/FCUBS_HEADER/BRANCH</td>
                     <td>String</td>
-                    <td>1</td>
+                    <td>0..1</td>
                     <td>N/A</td>
                     <td>N/A</td>
                     <td>Mapeo</td>
@@ -228,11 +228,11 @@ Flexcube</th>
     <tr>
      <td>v1:ModifyOverdraftLineRequest/v1:ModifyOverdraftLineRq/ifx:CustId/ifx:GovIssueIdent/ifx:GovIssueIdentType</td>
      <td>String</td>
-     <td>0..1</td>
+     <td>1</td>
      <td>N/A</td>
      <td>FCUBS_REQ_ENV/FCUBS_BODY/Facility-Full/UNIQUEIDTYPE</td>
      <td>String</td>
-     <td>0..1</td>
+     <td>1</td>
      <td>N/A</td>
                     <td>N/A</td>
      <td>Mapeo</td>
@@ -243,11 +243,11 @@ Flexcube</th>
     <tr>
      <td>v1:ModifyOverdraftLineRequest/v1:ModifyOverdraftLineRq/ifx:CustId/ifx:GovIssueIdent/ifx:IdentSerialNum</td>
      <td>String</td>
-     <td>0..1</td>
+     <td>1</td>
      <td>N/A</td>
      <td>FCUBS_REQ_ENV/FCUBS_BODY/Facility-Full/UNIQUEIDNUMBER</td>
      <td>String</td>
-     <td>0..1</td>
+     <td>1</td>
      <td>N/A</td>
                     <td>N/A</td>
      <td>Mapeo</td>
@@ -261,7 +261,7 @@ Flexcube</th>
      <td>0..1</td>
      <td>N/A</td>
      <td>FCUBS_REQ_ENV/FCUBS_BODY/Facility-Full/LIMITAMOUNT</td>
-     <td>String</td>
+     <td>Decimal</td>
      <td>0..1</td>
      <td>N/A</td>
                     <td>N/A</td>
@@ -276,7 +276,7 @@ Flexcube</th>
      <td>0..1</td>
      <td>N/A</td>
      <td>FCUBS_REQ_ENV/FCUBS_BODY/Facility-Full/APPROVEDAMT</td>
-     <td>String</td>
+     <td>Decimal</td>
      <td>0..1</td>
      <td>N/A</td>
                     <td>N/A</td>
@@ -295,7 +295,7 @@ Flexcube</th>
 <table border='1' cellspacing='0' cellpadding='5'>
  <thead>
   <tr>
-   <th colspan='13'>Mensaje Respuesta Exitoso</th>
+   <th colspan='14'>Mensaje Respuesta Exitoso</th>
   </tr>
   <tr>
    <th colspan='4'>Campo Destino
@@ -342,7 +342,7 @@ ESB</th>
    <td>N/A</td>
    <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:Severity</td>
    <td>String</td>
-   <td>1</td>
+   <td>0..1</td>
    <td>N/A</td>
    <td>N/A</td>
    <td>Constante</td>
@@ -355,9 +355,9 @@ ESB</th>
    <td>N/A</td>
    <td>N/A</td>
    <td>N/A</td>
-   <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:StatusDesc</td>
+   <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:StatusDesc</td> 
    <td>String</td>
-   <td>1</td>
+   <td>0..1</td>
    <td>N/A</td>
    <td>N/A</td>
    <td>Constante</td>
@@ -373,7 +373,7 @@ ESB</th>
 <table border='1' cellspacing='0' cellpadding='5'>
  <thead>
   <tr>
-   <th colspan='13'>Mensaje Respuesta Erronea</th>
+   <th colspan='14'>Mensaje Respuesta Erronea</th>
   </tr>
   <tr>
    <th colspan='4'>Campo Destino
@@ -408,7 +408,7 @@ ESB</th>
    <td>1</td>
    <td>N/A</td>
    <td>N/A</td>
-   <td>Homologacion</td>
+   <td>Mapeo</td>
    <td>Codigo de Respuesta de error</td>
    <td></td>
    <td>100</td>
@@ -420,10 +420,10 @@ ESB</th>
    <td>N/A</td>
    <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:Severity</td>
    <td>String</td>
-   <td>1</td>
+   <td>0..1</td>
    <td>N/A</td>
    <td>N/A</td>
-   <td>Homologacion</td>
+   <td>Mapeo</td>
    <td>Codigo IFX</td>
    <td></td>
    <td>Error</td>
@@ -435,10 +435,10 @@ ESB</th>
    <td>N/A</td>
    <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:StatusDesc</td>
    <td>String</td>
-   <td>1</td>
+   <td>0..1</td>
    <td>N/A</td>
    <td>N/A</td>
-   <td>Homologacion</td>
+   <td>Mapeo</td>
    <td>Estado de la transaccion</td>
    <td></td>
    <td>No es posible procesar la transaccion. Comuniquese con la Entidad.</td>
@@ -446,11 +446,11 @@ ESB</th>
   <tr>
    <td>FCUBS_RES_ENV/FCUBS_BODY/FCUBS_ERROR_RESP/ERROR[1]/ECODE</td>
    <td>Int</td>
-   <td>1</td>
+   <td>0..1</td>
    <td>N/A</td>
    <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:AdditionalStatus/ifx:StatusCode</td>
    <td>Long</td>
-   <td>1</td>
+   <td>0..1</td>
    <td>N/A</td>
    <td>N/A</td>
    <td>Mapeo</td>
@@ -461,15 +461,15 @@ ESB</th>
   <tr>
    <td>FCUBS_RES_ENV/FCUBS_BODY/FCUBS_ERROR_RESP/ERROR[1]/ECODE || FCUBS_RES_ENV/FCUBS_BODY/FCUBS_ERROR_RESP/ERROR[1]/EDESC</td>
    <td>String</td>
-   <td>1</td>
+   <td>0..1</td>
    <td>N/A</td>
    <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:AdditionalStatus/ifx:StatusDesc</td>
    <td>String</td>
-   <td>1</td>
+   <td>0..1</td>
    <td>N/A</td>
    <td>N/A</td>
-   <<td>Mapeo</td>
-   <td></td>
+   <td>Mapeo</td>
+   <td>Descripcion del error generado por el sistema backend</td>
    <td></td>
    <td>IV-INVALID:: Limit Line no valido</td>
   </tr>
@@ -482,7 +482,7 @@ ESB</th>
 | Nombre de la tabla en BD: | ESB_HOMOLOGATION |
 | Si se guarda en cache indicar su nombre: | HOMOLOGATIONS |
 | Indicar Atributo (NOM_ATTRIBUTE): | Canal |
-| Campo a homologar: | SOURCE|
+| Campo a homologar: | SOURCE |
 
 | Nombre de la BD: | AUDITORIA |
 | ------------------------- | ------------------- |
