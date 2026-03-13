@@ -63,7 +63,7 @@ Flexcube</th>
     <tr>
      <td>v1:ModifyOverdraftLineRequest/v1:ModifyOverdraftLineRq/ifx:RqUID</td>
                     <td>Integer</td>
-                    <td>1</td>
+                    <td>0..1</td>
                     <td>N/A</td>
                     <td>FCUBS_REQ_ENV/FCUBS_HEADER/TXNID</td>
                     <td>String</td>
@@ -78,7 +78,7 @@ Flexcube</th>
     <tr>
      <td>v1:ModifyOverdraftLineRequest/v1:ModifyOverdraftLineRq/ifx:MsgRqHdr/v2:Channel</td>
            <td>Integer</td>
-                    <td>0..1</td>
+                    <td>1</td>
                     <td>N/A</td>
            <td>FCUBS_REQ_ENV/FCUBS_HEADER/SOURCE</td>
            <td>String</td>
@@ -93,7 +93,7 @@ Flexcube</th>
     <tr>
      <td>v1:ModifyOverdraftLineRequest/v1:ModifyOverdraftLineRq/ifx:MsgRqHdr/ifx:BankInfo/ifx:BranchId</td>
                     <td>Integer</td>
-                    <td>0..1</td>
+                    <td>1</td>
                     <td>N/A</td>
                     <td>FCUBS_REQ_ENV/FCUBS_HEADER/BRANCH</td>
                     <td>String</td>
@@ -168,7 +168,7 @@ Flexcube</th>
     <tr>
                     <td>v1:ModifyOverdraftLineRequest/v1:ModifyOverdraftLineRq/ifx:MsgRqHdr/ifx:UserId/ifx:GovIssueIdent/ifx:IdentSerialNum</td>
                     <td>Integer</td>
-                    <td>1</td>
+                    <td>0..1</td>
                     <td>N/A</td>
                     <td>FCUBS_REQ_ENV/FCUBS_HEADER/SOURCE_USERID</td>
                     <td>String</td>
