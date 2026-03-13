@@ -35,12 +35,12 @@
 <table border='1' cellspacing='0' cellpadding='5'>
  <thead>
   <tr>
-   <th colspan='14'>Mensaje Solicitud</th>
+   <th colspan='13'>Mensaje Solicitud</th>
   </tr>
   <tr>
    <th colspan='4'>Campo Origen
 ESB</th>
-    <th colspan='10'>Campo Destino
+    <th colspan='9'>Campo Destino
 Flexcube</th>
     </tr>
     <tr>
@@ -295,12 +295,12 @@ Flexcube</th>
 <table border='1' cellspacing='0' cellpadding='5'>
  <thead>
   <tr>
-   <th colspan='14'>Mensaje Respuesta Exitoso</th>
+   <th colspan='13'>Mensaje Respuesta Exitoso</th>
   </tr>
   <tr>
    <th colspan='4'>Campo Destino
 Backend</th>
-   <th colspan='10'>Campo Origen
+   <th colspan='9'>Campo Origen
 ESB</th>
   </tr>
   <tr>
@@ -373,12 +373,12 @@ ESB</th>
 <table border='1' cellspacing='0' cellpadding='5'>
  <thead>
   <tr>
-   <th colspan='14'>Mensaje Respuesta Erronea</th>
+   <th colspan='13'>Mensaje Respuesta Erronea</th>
   </tr>
   <tr>
    <th colspan='4'>Campo Destino
 Backend</th>
-   <th colspan='10'>Campo Origen
+   <th colspan='9'>Campo Origen
 ESB</th>
   </tr>
   <tr>
