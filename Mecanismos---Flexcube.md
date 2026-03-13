@@ -469,7 +469,7 @@ ESB</th>
    <td>N/A</td>
    <td>N/A</td>
    <td>Mapeo</td>
-   <td>Descripcion del error generado por el sistema backend</td>
+   <td></td>
    <td></td>
    <td>IV-INVALID:: Limit Line no valido</td>
   </tr>
