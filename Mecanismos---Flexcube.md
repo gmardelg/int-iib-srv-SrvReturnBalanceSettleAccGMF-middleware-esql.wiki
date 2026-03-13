@@ -332,7 +332,7 @@ ESB</th>
    <td>YYYYMMDD HHMMSS</td>
    <td>Constante</td>
    <td>Codigo de Respuesta exitosa</td>
-   <td></td>
+   <td>hola</td>
    <td>0</td>
   </tr>
   <tr>
