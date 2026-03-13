@@ -465,7 +465,7 @@ ESB</th>
    <td>N/A</td>
    <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:AdditionalStatus/ifx:StatusDescError</td>
    <td>String</td>
-   <td>0..1</td>
+   <td>1</td>
    <td>N/A</td>
    <td>N/A</td>
    <td>Mapeo</td>
