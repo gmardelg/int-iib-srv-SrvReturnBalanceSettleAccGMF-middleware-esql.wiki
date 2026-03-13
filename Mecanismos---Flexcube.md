@@ -167,7 +167,7 @@ Flexcube</th>
     </tr> 
     <tr>
                     <td>v1:ModifyOverdraftLineRequest/v1:ModifyOverdraftLineRq/ifx:MsgRqHdr/ifx:UserId/ifx:GovIssueIdent/ifx:IdentSerialNum</td>
-                    <td>Integer</td>
+                    <td>String</td>
                     <td>0..1</td>
                     <td>N/A</td>
                     <td>FCUBS_REQ_ENV/FCUBS_HEADER/SOURCE_USERID</td>
