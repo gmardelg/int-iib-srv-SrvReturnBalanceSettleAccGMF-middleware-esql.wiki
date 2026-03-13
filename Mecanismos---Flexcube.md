@@ -445,7 +445,7 @@ ESB</th>
   </tr>
   <tr>
    <td>FCUBS_RES_ENV/FCUBS_BODY/FCUBS_ERROR_RESP/ERROR[1]/ECODE</td>
-   <td>Int</td>
+   <td>Long</td>
    <td>0..1</td>
    <td>N/A</td>
    <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:AdditionalStatus/ifx:StatusCode</td>
