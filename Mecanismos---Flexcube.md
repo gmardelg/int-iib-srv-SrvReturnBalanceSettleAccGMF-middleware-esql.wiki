@@ -452,7 +452,7 @@ ESB</th>
    <td>Long</td>
    <td>0..1</td>
    <td>N/A</td>
-   <td>N/A</td>
+   <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
    <td>Mapeo</td>
    <td>Toma los dos ultimos digitos del codigo de error de flexcube</td>
    <td></td>
