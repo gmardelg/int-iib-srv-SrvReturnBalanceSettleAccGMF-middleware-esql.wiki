@@ -464,7 +464,7 @@ ESB</th>
    <td>1</td>
    <td>N/A</td>
    <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:AdditionalStatus/ifx:StatusDescError</td>
-   <td>boolean/td>
+   <td>boolean</td>
    <td>1</td>
    <td>N/A</td>
    <td>N/A</td>
