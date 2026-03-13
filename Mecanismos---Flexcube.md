@@ -361,7 +361,7 @@ ESB</th>
    <td>N/A</td>
    <td>N/A</td>
    <td>Casteo</td>
-   <td>Estado de la transaccion</td>
+   <td></td>
    <td></td>
    <td>Transaccion Exitosa</td>
   </tr>
