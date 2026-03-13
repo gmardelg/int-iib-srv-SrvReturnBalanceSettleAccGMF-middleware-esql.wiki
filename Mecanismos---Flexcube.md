@@ -438,7 +438,7 @@ ESB</th>
    <td>0..1</td>
    <td>N/A</td>
    <td>N/A</td>
-   <td>Mapeo</td>
+   <td>Casteo</td>
    <td>Estado de la transaccion</td>
    <td></td>
    <td>No es posible procesar la transaccion. Comuniquese con la Entidad.</td>
@@ -453,7 +453,7 @@ ESB</th>
    <td>0..1</td>
    <td>N/A</td>
    <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
-   <td>Mapeo</td>
+   <td>Casteo</td>
    <td>Toma los dos ultimos digitos del codigo de error de flexcube</td>
    <td></td>
    <td>11</td>
