@@ -71,7 +71,7 @@ Flexcube</th>
                     <td>N/A</td>
                     <td>YYYYMMDD HHMMSS</td>
                     <td>Casteo</td>
-                    <td>ID de la transaccion enviado por el Canal</td>
+                    <td></td>
                     <td></td>
                     <td>1756916925396</td>
     </tr>
@@ -86,7 +86,7 @@ Flexcube</th>
            <td>N/A</td>
            <td>YYYYMMDD HHMMSS</td>
            <td>Homologacion</td>
-           <td>CANAL</td>
+           <td></td>
            <td></td>
            <td>CNL</td>
     </tr>
@@ -101,7 +101,7 @@ Flexcube</th>
                     <td>N/A</td>
                     <td>YYYYMMDD HHMMSS</td>
                     <td>Casteo</td>
-                    <td>Codigo de la oficina</td>
+                    <td></td>
                     <td></td>
                     <td>085</td>
     </tr>
@@ -131,7 +131,7 @@ Flexcube</th>
                     <td>N/A</td>
                     <td>N/A</td>
                     <td>Mapeo</td>
-                    <td>Nombre del servicio de FC</td>
+                    <td></td>
                     <td></td>
                     <td>LSFacilityService</td>
     </tr>
