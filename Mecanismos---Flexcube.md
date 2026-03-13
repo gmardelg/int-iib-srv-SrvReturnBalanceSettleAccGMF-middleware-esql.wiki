@@ -70,7 +70,7 @@ Flexcube</th>
                     <td>1</td>
                     <td>N/A</td>
                     <td>YYYYMMDD HHMMSS</td>
-                    <td>Mapeo</td>
+                    <td>Casteo</td>
                     <td>ID de la transaccion enviado por el Canal</td>
                     <td></td>
                     <td>1756916925396</td>
@@ -100,7 +100,7 @@ Flexcube</th>
                     <td>0..1</td>
                     <td>N/A</td>
                     <td>YYYYMMDD HHMMSS</td>
-                    <td>Mapeo</td>
+                    <td>Casteo</td>
                     <td>Codigo de la oficina</td>
                     <td></td>
                     <td>085</td>
@@ -130,7 +130,7 @@ Flexcube</th>
                     <td>1</td>
                     <td>N/A</td>
                     <td>N/A</td>
-                    <td>Constante</td>
+                    <td>Mapeo</td>
                     <td>Nombre del servicio de FC</td>
                     <td></td>
                     <td>LSFacilityService</td>
