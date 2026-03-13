@@ -72,7 +72,7 @@ Flexcube</th>
                     <td>YYYYMMDD HHMMSS</td>
                     <td>Casteo</td>
                     <td></td>
-                    <td></td>
+                    <td>hola</td>
                     <td>1756916925396</td>
     </tr>
     <tr>
@@ -87,7 +87,7 @@ Flexcube</th>
            <td>YYYYMMDD HHMMSS</td>
            <td>Homologacion</td>
            <td></td>
-           <td></td>
+           <td>hola</td>
            <td>CNL</td>
     </tr>
     <tr>
@@ -102,7 +102,7 @@ Flexcube</th>
                     <td>YYYYMMDD HHMMSS</td>
                     <td>Casteo</td>
                     <td></td>
-                    <td></td>
+                    <td>hola</td>
                     <td>085</td>
     </tr>
     <tr>
