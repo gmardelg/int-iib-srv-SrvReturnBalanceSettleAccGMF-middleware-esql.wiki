@@ -69,7 +69,7 @@ Flexcube</th>
                     <td>String</td>
                     <td>1</td>
                     <td>N/A</td>
-                    <td>N/A</td>
+                    <td>YYYYMMDD HHMMSS</td>
                     <td>Mapeo</td>
                     <td>ID de la transaccion enviado por el Canal</td>
                     <td></td>
@@ -84,7 +84,7 @@ Flexcube</th>
            <td>String</td>
            <td>0..1</td>
            <td>N/A</td>
-           <td>N/A</td>
+           <td>YYYYMMDD HHMMSS</td>
            <td>Homologacion</td>
            <td>CANAL</td>
            <td></td>
@@ -99,7 +99,7 @@ Flexcube</th>
                     <td>String</td>
                     <td>0..1</td>
                     <td>N/A</td>
-                    <td>N/A</td>
+                    <td>YYYYMMDD HHMMSS</td>
                     <td>Mapeo</td>
                     <td>Codigo de la oficina</td>
                     <td></td>
