@@ -345,7 +345,7 @@ ESB</th>
    <td>1</td>
    <td>N/A</td>
    <td>YYYYMMDD HHMMSS</td>
-   <td>Constante</td>
+   <td>Casteo</td>
    <td>Codigo IFX</td>
    <td></td>
    <td>Info</td>
@@ -360,7 +360,7 @@ ESB</th>
    <td>1</td>
    <td>N/A</td>
    <td>N/A</td>
-   <td>Constante</td>
+   <td>Casteo</td>
    <td>Estado de la transaccion</td>
    <td></td>
    <td>Transaccion Exitosa</td>
