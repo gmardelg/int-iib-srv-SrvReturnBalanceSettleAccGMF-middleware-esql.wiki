@@ -454,7 +454,7 @@ ESB</th>
    <td>N/A</td>
    <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
    <td>Casteo</td>
-   <td>Toma los dos ultimos digitos del codigo de error de flexcube</td>
+   <td></td>
    <td></td>
    <td>11</td>
   </tr>
