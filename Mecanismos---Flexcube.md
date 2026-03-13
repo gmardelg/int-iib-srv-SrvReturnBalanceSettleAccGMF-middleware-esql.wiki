@@ -425,7 +425,7 @@ ESB</th>
    <td>N/A</td>
    <td>Mapeo</td>
    <td>Codigo IFX</td>
-   <td></td>
+   <td>Ofuscamiento</td>
    <td>Error</td>
   </tr>
   <tr>
@@ -440,7 +440,7 @@ ESB</th>
    <td>N/A</td>
    <td>Casteo</td>
    <td>Estado de la transaccion</td>
-   <td></td>
+   <td>Ofuscamiento</td>
    <td>No es posible procesar la transaccion. Comuniquese con la Entidad.</td>
   </tr>
   <tr>
