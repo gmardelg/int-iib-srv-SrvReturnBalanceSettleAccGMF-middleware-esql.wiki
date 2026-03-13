@@ -449,7 +449,7 @@ ESB</th>
    <td>0..1</td>
    <td>N/A</td>
    <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:AdditionalStatus/ifx:StatusCode</td>
-   <td>Long</td>
+   <td>boolean</td>
    <td>1</td>
    <td>N/A</td>
    <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
@@ -464,7 +464,7 @@ ESB</th>
    <td>1</td>
    <td>N/A</td>
    <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:AdditionalStatus/ifx:StatusDescError</td>
-   <td>String</td>
+   <td>boolean/td>
    <td>1</td>
    <td>N/A</td>
    <td>N/A</td>
