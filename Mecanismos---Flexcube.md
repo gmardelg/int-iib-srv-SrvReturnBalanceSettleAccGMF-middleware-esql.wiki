@@ -322,7 +322,7 @@ ESB</th>
  <tbody>
   <tr>
    <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:StatusCode</td>
-   <td>String</td>
+   <td>Long</td>
    <td>0..1</td>
    <td>N/A</td>
    <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:StatusCode</td>
@@ -341,7 +341,7 @@ ESB</th>
    <td>N/A</td>
    <td>N/A</td>
    <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:Severity</td>
-   <td>String</td>
+   <td>Integer</td>
    <td>1</td>
    <td>N/A</td>
    <td>N/A</td>
@@ -356,7 +356,7 @@ ESB</th>
    <td>N/A</td>
    <td>N/A</td>
    <td>v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/ifx:Status/ifx:StatusDesc</td> 
-   <td>String</td>
+   <td>Integer</td>
    <td>1</td>
    <td>N/A</td>
    <td>N/A</td>
