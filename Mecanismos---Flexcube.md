@@ -5,7 +5,7 @@
 ## Informacion Mensajeria
 | No. | Nombre Servicio | Descripcion Interfaz | Canal | Proveedor | Nombre Operacion | Dominio |
 | --- | --------------- | -------------------- | ----- | --------- | ---------------- | ------- |
-| 1   | SrvOverdraftLine_ModifyOverdraftLine| Modificacion de las lineas de sobregiro desde el canal Sofia | Sofia | PruebaError| ModifyOverdraftLine | accounts|
+| 1   | SrvOverdraftLine_ModifyOverdraftLine| Modificacion de las lineas de sobregiro desde el canal Sofia | Sofia | PruebaError| ModifyOverdraftLiner | accounts|
 
 
 ## Informacion del Legado
